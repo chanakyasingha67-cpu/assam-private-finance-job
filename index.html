@@ -28,7 +28,6 @@
     .details strong { color: #0f172a; }
     .btn-row { display: flex; gap: 8px; }
     .wa-btn { flex: 1; background: #16a34a; color: #fff; text-align: center; text-decoration: none; padding: 10px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; }
-    .call-btn { background: #0f172a; color: #fff; text-align: center; text-decoration: none; padding: 10px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 700; }
     footer { text-align: center; font-size: 0.78rem; color: #64748b; margin-top: 24px; padding: 0 16px; }
   </style>
 </head>
@@ -44,7 +43,6 @@
   </div>
 
   <div class="container">
-    <!-- District Filter Buttons -->
     <div class="filters" id="filterBar">
       <button class="filter-btn active" onclick="filterJobs('All', this)">All Assam</button>
       <button class="filter-btn" onclick="filterJobs('Bongaigaon', this)">Bongaigaon</button>
@@ -55,15 +53,12 @@
       <button class="filter-btn" onclick="filterJobs('Nagaon', this)">Nagaon</button>
     </div>
 
-    <!-- TOP AD SLOT: Paste your Adsterra / Monetag / AdSense banner code inside this div later -->
     <div class="ad-box" id="top-ad">
       Advertisement Space (Paste Ad Code Here Later)
     </div>
 
-    <!-- Job Cards Container -->
     <div id="jobList"></div>
 
-    <!-- BOTTOM AD SLOT -->
     <div class="ad-box" id="bottom-ad">
       Advertisement Space (Paste Ad Code Here Later)
     </div>
@@ -75,42 +70,61 @@
   </footer>
 
   <script>
-    // ============================================================
-    // EASY DAILY JOB UPDATE LIST (Edit only this section on phone!)
-    // ============================================================
     const jobs = [
       {
         district: "Bongaigaon",
-        walkInDate: "Walk-In: This Week (10 AM - 3 PM)",
-        role: "Field Officer / Customer Service Officer (CSO)",
-        company: "Arohan Financial Services Ltd.",
-        qualification: "12th Pass / Graduate (Age 18–30)",
-        salary: "₹13,500 – ₹17,000/month + Fuel + Incentives + PF",
-        requirement: "Valid Driving Licence & Bike/Scooty required",
-        address: "Near Chapaguri Road, Bongaigaon Branch, Assam",
-        contact: "Visit Branch Directly with CV & Aadhaar"
+        walkInDate: "Active Opening (Apply Online / Branch)",
+        role: "Senior Executive – Debt Management Services (SME)",
+        company: "Bajaj Finance Ltd.",
+        qualification: "Graduate (0–2 Years Experience)",
+        salary: "₹18,000 – ₹25,000/month + Performance Incentives",
+        requirement: "Local area knowledge in Bongaigaon & basic MS Office",
+        address: "Bajaj Finance Branch Office, Bongaigaon, Assam",
+        contact: "Apply via Bajaj Finserv Careers / Naukri portal"
       },
       {
         district: "Guwahati",
-        walkInDate: "Walk-In: Mon to Fri (10:30 AM)",
-        role: "Senior Executive – Debt Management / Sales",
+        walkInDate: "Verified Open (Dec 2026 / Jan 2027)",
+        role: "Assistant Manager – PLCS (Personal Loan Cross-Sell)",
         company: "Bajaj Finance Ltd.",
-        qualification: "Graduate (Freshers & Experienced)",
-        salary: "₹18,000 – ₹25,000/month + Incentives",
-        requirement: "Good communication & local area knowledge",
-        address: "GS Road / Zoo Road Regional Office, Guwahati",
-        contact: "Apply via Bajaj Finserv Careers or Walk-In"
+        qualification: "Any Graduate (2–3 Years Loan/Insurance Sales Exp.)",
+        salary: "₹35,000 – ₹42,000/month (₹4.5–5 LPA) + Incentives",
+        requirement: "Team handling, direct/channel sales & MS Office skills",
+        address: "Guwahati Regional Office, Kamrup Metro, Assam",
+        contact: "Apply directly on Bajaj Finance Official Careers"
       },
       {
-        district: "Barpeta",
-        walkInDate: "Walk-In: Open Drive",
-        role: "Branch Credit & Field Executive",
-        company: "Satin Creditcare Network Ltd.",
-        qualification: "12th Pass / Any Graduate",
-        salary: "₹14,000 – ₹18,500/month + Allowances",
-        requirement: "Two-wheeler with DL & clean CIBIL score",
-        address: "Barpeta Road / Howly Branch Office, Assam",
-        contact: "Carry Resume, Marksheet, PAN & Aadhaar"
+        district: "Guwahati",
+        walkInDate: "Active Opening (Verified Dec 2026)",
+        role: "Area Credit Manager",
+        company: "Mahindra & Mahindra Financial Services Ltd.",
+        qualification: "Graduate / MBA (Credit Underwriting Experience)",
+        salary: "As per NBFC Industry Standards + Allowances",
+        requirement: "Experience in vehicle/retail loan credit assessment",
+        address: "Mahindra Finance Regional Office, Guwahati, Assam",
+        contact: "Apply on mahindrafinance.com"
+      },
+      {
+        district: "Bongaigaon",
+        walkInDate: "Open Recruitment (Freshers Eligible)",
+        role: "Business Executive (Contractual) & Branch Sales",
+        company: "Mahindra Finance",
+        qualification: "12th Pass / Graduate (0 Years Experience)",
+        salary: "₹16,500/month (~₹2 LPA) + Fuel & Incentives",
+        requirement: "Two-wheeler with valid Driving Licence & smartphone",
+        address: "2nd Floor, Basumatary House, Chapaguri Road, Bongaigaon",
+        contact: "Visit Branch with CV, Aadhaar, PAN & DL"
+      },
+      {
+        district: "Guwahati",
+        walkInDate: "Active Hiring (Apply Online)",
+        role: "Cashier (On-Roll)",
+        company: "Mahindra Finance",
+        qualification: "Graduate in any discipline (Min. 18 Months Cash Exp.)",
+        salary: "As per Company Scale + PF, ESIC & Medical Benefits",
+        requirement: "Cash reconciliation, daily receipts & basic computer skills",
+        address: "Chaygaon Branch, Kamrup District (Near Guwahati), Assam",
+        contact: "Apply via Mahindra Finance Careers / DailyAssamJob"
       }
     ];
 
