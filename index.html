@@ -17,7 +17,7 @@
     .filters::-webkit-scrollbar { display: none; }
     .filter-btn { background: #fff; border: 1px solid #cbd5e1; color: #334155; padding: 7px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
     .filter-btn.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
-    .ad-box { background: #e2e8f0; border: 1px dashed #94a3b8; border-radius: 8px; padding: 14px; text-align: center; font-size: 0.78rem; color: #475569; margin-bottom: 14px; }
+    .ad-box { display: flex; justify-content: center; align-items: center; min-height: 56px; margin-bottom: 14px; overflow: hidden; }
     .job-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); border-left: 4px solid #1d4ed8; }
     .badge-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
     .district-badge { background: #dbeafe; color: #1e40af; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 12px; }
@@ -53,15 +53,21 @@
       <button class="filter-btn" onclick="filterJobs('Nagaon', this)">Nagaon</button>
     </div>
 
+    <!-- LIVE ADSTERRA 320x50 BANNER -->
     <div class="ad-box" id="top-ad">
-      Advertisement Space (Paste Ad Code Here Later)
+      <script>
+        atOptions = {
+          'key' : '59fee5e79029db7a2d286b3756ec753d',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://bicea.org/22/59fee5e79029db7a2d286b3756ec753d"></script>
     </div>
 
     <div id="jobList"></div>
-
-    <div class="ad-box" id="bottom-ad">
-      Advertisement Space (Paste Ad Code Here Later)
-    </div>
   </div>
 
   <footer>
@@ -142,7 +148,7 @@
 
       filtered.forEach(job => {
         const shareText = encodeURIComponent(
-          `*${job.role}* at *${job.company}*\n📍 District: ${job.district}\n🎓 Qualification: ${job.qualification}\n💰 Salary: ${job.salary}\n📅 ${job.walkInDate}\n🏢 Address: ${job.address}\n\nMore Assam Finance Jobs: ${window.location.href}`
+          `*${job.role}* at *${job.company}*\n📍 District: ${job.district}\n🎓 Qualification: ${job.qualification}\n💰 Salary: ${job.salary}\n📅 ${job.walkInDate}\n🏢 Address: ${job.address}\n\nMore Assam Finance Jobs: https://vercel.app`
         );
 
         list.innerHTML += `
@@ -161,7 +167,7 @@
               <strong>📞 How to Apply:</strong> ${job.contact}
             </div>
             <div class="btn-row">
-              <a class="wa-btn" href="https://whatsapp.com{shareText}" target="_blank">📲 Share on WhatsApp</a>
+              <a class="wa-btn" href="https://wa.me{shareText}" target="_blank">📲 Share on WhatsApp</a>
             </div>
           </div>
         `;
